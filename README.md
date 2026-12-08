@@ -5,22 +5,27 @@
 
 <div align="center">
 
-# Hi, I'm Muhammad Haris 👋
+# Muhammad Haris
 
-### WordPress & React.js Developer
+### WordPress Developer | Junior React.js Developer
 
-Building modern websites, powerful eCommerce experiences, and scalable web applications.
+Building responsive websites, eCommerce experiences, and modern web applications.
 
-<p>
-  <a href="https://haris-dev-01.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-4166B0?style=for-the-badge" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/haris-dev-01">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+<br/>
 
-📍 Islamabad, Pakistan | 🌍 Open to Remote Opportunities
+<a href="https://haris-dev-01.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Work-4166B0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/muhammad-haris-3b75b8216/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/haris-dev-01">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+📍 Islamabad, Pakistan · 🌍 Open to Remote Opportunities
 
 </div>
 
@@ -28,123 +33,135 @@ Building modern websites, powerful eCommerce experiences, and scalable web appli
 
 ## 👨‍💻 About Me
 
-I'm a Web Developer with 3+ years of experience building professional, responsive, and user-friendly websites and web applications.
+I'm a **Web Developer with 4+ years of professional experience in WordPress development**, working with clients remotely and building websites and digital solutions for businesses.
 
-My primary expertise is in **WordPress development and modern frontend development using React.js**.
+My core expertise is in **WordPress, WooCommerce, and Elementor development**, alongside growing expertise in **React.js and modern frontend development**.
 
-I enjoy transforming ideas into functional digital experiences, developing custom website solutions, and creating clean, maintainable code.
+I enjoy turning ideas into functional digital experiences, building responsive user interfaces, solving practical problems, and continuously improving my development skills.
 
-- 💻 Experienced in WordPress and WooCommerce development.
-- 🎨 Building responsive interfaces using Elementor and modern frontend technologies.
-- ⚛️ Developing React.js applications and reusable components.
-- 🛠️ Working with PHP, MySQL, JavaScript, and modern development tools.
-- 🚀 Interested in building scalable applications and solving real-world problems.
-- 🌱 Continuously learning and improving my development skills.
+- 4+ years of hands-on WordPress development experience.
+- Experience delivering projects for international clients.
+- WordPress, WooCommerce, and Elementor development.
+- Frontend development with HTML, CSS, and JavaScript.
+- Currently expanding my expertise in React.js.
+- Exploring backend technologies and full-stack application development.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Technical Skills
 
-### WordPress Development
+### WordPress & CMS Development
 
 <p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 </p>
 
 ### Backend & Database
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
 </p>
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Selected Projects & Work
+## 🚀 Featured Projects
 
-### 🌐 WordPress & WooCommerce
+### 🌐 WordPress & WooCommerce Projects
 
-| Project | Description | Website |
-|---|---|---|
-| Regal Glows | Skincare & haircare eCommerce store | [Visit Website](https://regalglows.com/) |
-| Polque | Business website development | [Visit Website](https://polque.com/) |
-| Mudanzas Barcelona HBC | Moving company website | [Visit Website](https://www.mamudanzabarcelona.com/) |
+**[Regal Glows](https://regalglows.com/)**
 
-### ⚛️ React & Application Development
+Skincare and haircare eCommerce website built with WordPress and WooCommerce.
 
-**CRM Application — Codivra**
+**[Polque](https://polque.com/)**
 
-Working on a CRM application using modern web technologies.
+Business website development and frontend implementation.
 
-- React.js frontend
-- Node.js and Express backend
-- Supabase database
+**Mudanzas Barcelona HBC**
+
+Moving company website development.  
+[View Portfolio](https://haris-dev-01.github.io/portfolio/)
+
+### ⚛️ Application Development
+
+**Codivra CRM — In Development**
+
+A CRM application focused on managing business operations, customers, projects, and team activities.
+
+**Technology stack:**
+- React.js
+- Node.js & Express.js
+- Supabase & PostgreSQL
 - Prisma ORM
-- JWT-based authentication
+- JWT Authentication
 
 ---
 
-## 📊 Development Focus
+## 💡 What I Work On
 
-- WordPress & WooCommerce Development
-- Custom Elementor Implementations
-- Responsive Web Design
-- React.js & Component-Based Development
-- JavaScript & Frontend Functionality
-- PHP & Custom WordPress Functionality
+- Custom WordPress Website Development
+- WooCommerce Store Development
+- Elementor & Responsive UI Implementation
+- Custom Website Functionality
+- React.js Components & Frontend Applications
+- JavaScript Interactions
+- PHP & MySQL
 - API Integration
 - Database-Driven Applications
 
 ---
 
-## 🎯 Currently Focused On
+## 🌱 Currently Learning & Building
 
-- Improving React.js application development.
-- Building practical full-stack applications.
-- Developing reusable WordPress solutions.
-- Writing cleaner and more maintainable code.
-- Expanding my portfolio with real-world projects.
+- Improving React.js and component-based development.
+- Building practical frontend applications.
+- Exploring full-stack development.
+- Working with APIs, databases, and authentication.
+- Improving code quality and development workflows.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
-
-<p align="center">
-  <a href="https://github.com/haris-dev-01">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://haris-dev-01.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-4166B0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
+I'm open to remote opportunities, freelance projects, and collaborations with developers and businesses worldwide.
 
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+<a href="https://www.linkedin.com/in/muhammad-haris-3b75b8216/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://haris-dev-01.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-4166B0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+⭐ Feel free to explore my repositories and projects.
 
 </div>
